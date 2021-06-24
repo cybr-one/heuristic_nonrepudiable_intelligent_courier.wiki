@@ -30,7 +30,7 @@ Redistributions of source code must retain the above copyright notice, this list
 
 **Novelty**
 
->###Using Sage Search Partners, 3 searches were conducted:
+>Using Sage Search Partners, 3 x queries were conducted:
 
 >1. "Machine Learning" +"Carrier + Pigeon" + "Heuristics or Behavior" + "Disaster + Recovery or business + continuity or COOP"
 _The search returned 3,198 results; with the most relevant research being _
@@ -45,23 +45,40 @@ _The search returned 0 results.
 
 
 
->**Objective 1**
-
->**Objective 2**
-
->**Objective 3**
-
-
 # America must assume everything connected to the internet is compromised, and will be hacked. 
+
 
 
 >Zero-trust is an evolving set of cybersecurity paradigms that moves defenses from static, network-based perimeters to focus on users, assets, and resources. The concept assumes there is no implicit trust granted to assets or user accounts based solely on their physical or network location (i.e., local area networks versus the internet) or based on asset ownership (enterprise or personally owned). Authentication and authorization (both subject and device) are discrete functions performed before a session to an enterprise resource is established. Zero trust is a response to enterprise network trends that include remote users, bring your own device (BYOD), and cloud-based assets that are not located within an enterprise-owned network boundary. Zero trust focuses on protecting resources (assets, services, workflows, network accounts, etc.), not network segments, as the network location is no longer seen as the prime component to the security posture of the resource. 
 
 >Persistent contest in cyberspace by near-peer adversaries presents unprecedented challenges to small businesses, local / state / tribal governments. Cyber-attacks, information warfare, fake news - exactly 10 years ago Estonia was one of the first countries to come under attack from this modern form of hybrid warfare. Cyber aggression is very different to kinetic warfare - It allows an adversary to create confusion, while staying well below the level of an armed attack. This results in seemingly sporadic, violent, low density conflicts. 
 
->**The United States has absorbed damage from these cyber effects as evidenced by the Unite the Right rally in Charlottesville, Virginia (2017), civil unrest in Seattle's Capitol Hill Autonomous Zone (2020), and the January 6th insurrection on the United States Capitol.**
+# The United States has absorbed damage from these cyber effects. This is evidenced by:
 
->All effects were cyber-physical in nature as information was weaponized with malicious intent, delivered via victims using electronic methods (social media) **_to exploit societal vulnerabilities of American inequity, evoking catharsis for remote manipulation of the human target._** Local violence ensures, and the victims feel as if they are doing the right thing in the name of American Democracy. OSINT confirms the plausibility of the attack narrative as "almost certain" in accordance with NIST Special Publication 800-30. 
+>_**Unite the Right rally in Charlottesville, Virginia (2017)**_
+
+>_**Civil unrest in Seattle's Capitol Hill Autonomous Zone (2020)**_
+
+>_**January 6th insurrection on the United States Capitol**_
+
+> The effects are cyber-physical in nature as information was weaponized with malicious intent and delivered to humans using electronic methods, and causing physical actions tied to a geodesic point on the earth's surface. 
+
+**_## ATTACK NARRATIVE_**
+>1. Exploit societal vulnerabilities within US History using Social Media
+
+to
+
+>2. Evoke catharsis for remote manipulation of American Citizens in the interests of hostile, foreign actors 
+
+causing
+
+>3. American Citizens to vote against their own interests, thus voting against the interests of the American Democratic process itself
+
+resulting in
+
+## **_>Targeted, low density pockets of civil unrest accross the Country. _**
+
+_**## OSINT confirms the plausibility of the attack narrative as "almost certain" in accordance with NIST Special Publication 800-30. **_
 
 >_**Without a solution the nation risks at least 1 additional human life lost due to COVID. The humans who administer policy for tribal, local and state governments throughout the Nation are being directly impacted by this form of warfare; potentially rendering them incapable of restoring the United States Government.**_
 
