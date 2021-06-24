@@ -25,7 +25,7 @@ Redistributions of source code must retain the above copyright notice, this list
 
 **Proposed Solution**
 
->## **Peer-to-Peer Communication using the Zero-Trust Paradigm to Transparently Restore Government**
+>## **Peer-to-Peer Communication using intelligent couriers**
 
 
 **Novelty**
