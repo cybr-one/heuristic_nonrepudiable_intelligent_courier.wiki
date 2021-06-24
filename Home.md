@@ -1,8 +1,8 @@
-heuristic_nonrepudiable_intelligent_courier 
-
+_**heuristic_nonrepudiable_intelligent_courier **_
 Copyright 2021, Dante Leach 
-
 Copyright 2021, Deondre James
+
+
 
 Redistribution and use in source and binary forms, with or without modification, are permitted provided that the following conditions are met:
 Redistributions of source code must retain the above copyright notice, this list of conditions and the following disclaimer. Redistributions in binary form must reproduce the above copyright notice, this list of conditions and the following disclaimer in the documentation and/or other materials provided with the distribution. Neither the name of the copyright holder nor the names of its contributors may be used to endorse or promote products derived from this software without specific prior written permission.
@@ -18,21 +18,32 @@ THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS" AND 
 https://viewer.diagrams.net/?highlight=0000ff&edit=_blank&layers=1&nav=1&title=index.html#Uhttps%3A%2F%2Fraw.githubusercontent.com%2Fcybr-one%2Fheuristic_nonrepudiable_intelligent_courier%2Fmain%2Findex.html 
 
 
-# Q: In the event of a total government shutdown, how will will critical infrastructure and industrial control systems be recovered? 
+## Q: In the event of a total government shutdown, how will will critical infrastructure and industrial control systems be recovered? 
 
-# A: By leveraging Cyber Physical Systems to Automate the Digital Restoration of Government
+## A: By leveraging Cyber Physical Systems to Automate the Digital Restoration of Government
 
 
-## Peer-to-Peer Communication using the Zero-Trust Paradigm to Transparently Restore Government
 
-###Novelty: 
-In a sage search conducted via the Western Governor's University Library, 3 terms were searched
 
-1. "Machine Learning" +"Carrier+Pigeon" + "Heuristics or Behaivor" + "Disaster+Recovery or business+continuity or COOP"
 
-2. "Unmanned Aerial System Cannabis Delivery" + "State or Local or Tribal" + "government"
+#Peer-to-Peer Communication using the Zero-Trust Paradigm to Transparently Restore Government
+
+**Novelty:** 
+Using Sage Search Partners, 3 searches were conducted:
+
+1. "Machine Learning" +"Carrier + Pigeon" + "Heuristics or Behavior" + "Disaster + Recovery or business + continuity or COOP"
+
+_The search returned 3,198 results; with the most relevant research being _
+_"CONTRACTING IN THE AGE OF THE INTERNET OF THINGS: ARTICLE 2 OF THE UCC AND BEYOND"_
+
+2. "Unmanned Aerial System" + "Cannabis" + "Delivery"
+
+_The search returned 9 results; with the most relevant research being _
+_"SUBSTANCE USE DISORDERS AND COVID-19: MULTI-FACETED PROBLEMS WHICH REQUIRE MULTI-PRONGED SOLUTIONS"_
 
 3. "Veteran" and "Remote+Work or Remote+Workforce or Work+at+home or Work+from+home" and "Americans with Disabilities" 
+
+_The search returned 0 results.
 
 Objective 1
 
