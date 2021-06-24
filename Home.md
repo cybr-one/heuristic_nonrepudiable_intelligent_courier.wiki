@@ -12,13 +12,13 @@ Redistributions of source code must retain the above copyright notice, this list
 **Problem:**
 >## In the event of a total government shutdown
 
->_**Estonia 2007 **_
+>_**Puerto Rico 2016**_
 
 >_**Seattle 2020**_
 
 >_**Houston 2021**_
 
->_**Puerto Rico 2016**_
+
 
 >how can Tribal, Local, State, and Federal Government agencies restore services to people, recover processes and leverage technology securely, yet maintain transparency in Government? 
 
