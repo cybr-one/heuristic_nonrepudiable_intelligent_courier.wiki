@@ -53,7 +53,7 @@ _The search returned 0 results.
 
 >Persistent contest in cyberspace by near-peer adversaries presents unprecedented challenges to small businesses, local / state / tribal governments. Cyber-attacks, information warfare, fake news - exactly 10 years ago Estonia was one of the first countries to come under attack from this modern form of hybrid warfare. Cyber aggression is very different to kinetic warfare - It allows an adversary to create confusion, while staying well below the level of an armed attack. This results in seemingly sporadic, violent, low density conflicts. 
 
-# The United States has absorbed damage from these cyber effects. This is evidenced by:
+# The United States has absorbed damage from these cyber effects:
 
 >_**Unite the Right rally in Charlottesville, Virginia (2017)**_
 
@@ -63,7 +63,8 @@ _The search returned 0 results.
 
 > The effects are cyber-physical in nature as information was weaponized with malicious intent and delivered to humans using electronic methods, and causing physical actions tied to a geodesic point on the earth's surface. 
 
-**_## ATTACK NARRATIVE_**
+# ATTACK NARRATIVE
+
 >1. Exploit societal vulnerabilities within US History using Social Media
 
 to
@@ -90,9 +91,15 @@ Targeted, low density pockets of civil unrest throughout the United States of Am
 >The thing that we call the Networked Society today looked differently a hundred years ago. One of the primary ways to communicate was with carrier pigeons. With training, they have been used for communication for a very long time, especially in China. In ancient Egypt, people used pigeons to send messages home from ships at sea. Carrier pigeons are also mentioned several times in ancient Greek and Roman literature.
 
 >##Technical Approach 
->People - Veterans, Farmers, Government Officials 
+>People
 
->Processes - Carrier Pigeons, CI / CD, Machine Learning 
+Veterans
 
->Technology - Social Media, sUAS
+Farmers
+
+Governments
+
+>##Processes - Carrier Pigeons, CI / CD, Machine Learning 
+
+>##Technology - Social Media, sUAS
 
