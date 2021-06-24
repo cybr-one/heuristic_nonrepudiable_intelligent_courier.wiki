@@ -9,7 +9,7 @@ Redistributions of source code must retain the above copyright notice, this list
 
 # CONCEPT
 
-**Problem:**
+
 >## In the event of a government shutdown
 
 >_**Estonia 2007**_
@@ -20,12 +20,16 @@ Redistributions of source code must retain the above copyright notice, this list
 
 
 
->## how can Tribal, Local, State, and Federal Government agencies restore services to people, recover processes and leverage technology securely, yet maintain transparency in Government? 
+>## **How can Tribal, Local, State, and Federal Government agencies restore services to people, recover processes and leverage technology securely, yet maintain transparency in Government?** 
 
-**Proposed Solution" 
+
+**Proposed Solution**
+
 >## **Peer-to-Peer Communication using the Zero-Trust Paradigm to Transparently Restore Government**
 
-**Novelty:** 
+
+**Novelty**
+
 >###Using Sage Search Partners, 3 searches were conducted:
 
 >1. "Machine Learning" +"Carrier + Pigeon" + "Heuristics or Behavior" + "Disaster + Recovery or business + continuity or COOP"
