@@ -76,9 +76,12 @@ causing
 
 resulting in
 
-## **_>Targeted, low density pockets of civil unrest accross the Country. _**
+Targeted, low density pockets of civil unrest throughout the United States of America
 
-_**## OSINT confirms the plausibility of the attack narrative as "almost certain" in accordance with NIST Special Publication 800-30. **_
+
+
+**## OSINT confirms the plausibility of the attack narrative as "almost certain" in accordance with NIST Special Publication 800-30.**
+
 
 >_**Without a solution the nation risks at least 1 additional human life lost due to COVID. The humans who administer policy for tribal, local and state governments throughout the Nation are being directly impacted by this form of warfare; potentially rendering them incapable of restoring the United States Government.**_
 
