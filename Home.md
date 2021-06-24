@@ -45,11 +45,13 @@ Persistent contest in cyberspace by near-peer adversaries presents unprecedented
 
 All effects were cyber-physical in nature as information was weaponized with malicious intent, delivered via victims using electronic methods (social media) **_to exploit societal vulnerabilities of American inequity, evoking catharsis for remote manipulation of the human target._** Local violence ensures, and the victims feel as if they are doing the right thing in the name of American Democracy. OSINT confirms the plausibility of the attack narrative as "almost certain" in accordance with NIST Special Publication 800-30. 
 
-# Without a solution the nation risks at least 1 additional human life lost due to COVID. The humans who administer policy for tribal, local and state governments throughout the Nation are being directly impacted by this form of warfare; potentially rendering them incapable of restoring the United States Government.
-
-## Peer-to-Peer Communication using the Zero-Trust Paradigm to Transparently Restore Government
+Without a solution the nation risks at least 1 additional human life lost due to COVID. The humans who administer policy for tribal, local and state governments throughout the Nation are being directly impacted by this form of warfare; potentially rendering them incapable of restoring the United States Government.
 
 Zero-trust is an evolving set of cybersecurity paradigms that move defenses from static, network-based perimeters to focus on users, assets, and resources. The concept assumes there is no implicit trust granted to assets or user accounts based solely on their physical or network location (i.e., local area networks versus the internet) or based on asset ownership (enterprise or personally owned). Authentication and authorization (both subject and device) are discrete functions performed before a session to an enterprise resource is established. Zero trust is a response to enterprise network trends that include remote users, bring your own device (BYOD), and cloud-based assets that are not located within an enterprise-owned network boundary. Zero trust focuses on protecting resources (assets, services, workflows, network accounts, etc.), not network segments, as the network location is no longer seen as the prime component to the security posture of the resource. 
+
+
+
+
 
 #Recovering Our Digital Humanity
 The thing that we call the Networked Society today looked differently a hundred years ago. One of the primary ways to communicate was with carrier pigeons. With training, they have been used for communication for a very long time, especially in China. In ancient Egypt, people used pigeons to send messages home from ships at sea. Carrier pigeons are also mentioned several times in ancient Greek and Roman literature.
