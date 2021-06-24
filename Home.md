@@ -18,7 +18,7 @@ THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS" AND 
 https://viewer.diagrams.net/?highlight=0000ff&edit=_blank&layers=1&nav=1&title=index.html#Uhttps%3A%2F%2Fraw.githubusercontent.com%2Fcybr-one%2Fheuristic_nonrepudiable_intelligent_courier%2Fmain%2Findex.html 
 
 
-## Q: In the event of a total government shutdown, how can Government entities recover securely, while maintaining transparency? 
+## Q: In the event of a total government shutdown, how can the United States of America recover people, processes and technology securely, yet remain transparent? 
 
 ## POTENTIAL SOLUTION
 **Leverage the scientific control, and creative wartime skills of Veterans for employing Cyber Physical Systems to Automate the Digital Restoration of Government**
