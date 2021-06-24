@@ -10,9 +10,9 @@ Redistributions of source code must retain the above copyright notice, this list
 # CONCEPT
 
 **Problem:**
->## In the event of a total government shutdown
+>## In the event of a government shutdown
 
->_**Puerto Rico 2016**_
+>_**Estonia 2007**_
 
 >_**Seattle 2020**_
 
@@ -20,7 +20,7 @@ Redistributions of source code must retain the above copyright notice, this list
 
 
 
->how can Tribal, Local, State, and Federal Government agencies restore services to people, recover processes and leverage technology securely, yet maintain transparency in Government? 
+>## how can Tribal, Local, State, and Federal Government agencies restore services to people, recover processes and leverage technology securely, yet maintain transparency in Government? 
 
 **Proposed Solution" 
 >## **Peer-to-Peer Communication using the Zero-Trust Paradigm to Transparently Restore Government**
