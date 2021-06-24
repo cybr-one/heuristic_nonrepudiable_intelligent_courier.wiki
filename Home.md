@@ -10,9 +10,11 @@ THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS" AND 
 https://viewer.diagrams.net/?highlight=0000ff&edit=_blank&layers=1&nav=1&title=index.html#Uhttps%3A%2F%2Fraw.githubusercontent.com%2Fcybr-one%2Fheuristic_nonrepudiable_intelligent_courier%2Fmain%2Findex.html 
 
 
-##Q: In the event of a total government shutdown, how can the United States of America recover people, processes and technology securely, yet remain transparent? 
+**Problem:**
+### In the event of a total government shutdown, how can the United States of America recover people, processes and technology securely, yet remain transparent? 
 
-##POTENTIAL SOLUTION: **Peer-to-Peer Communication using the Zero-Trust Paradigm to Transparently Restore Government**
+**Proposed Solution" 
+### **Peer-to-Peer Communication using the Zero-Trust Paradigm to Transparently Restore Government**
 
 **Novelty:** 
 Using Sage Search Partners, 3 searches were conducted:
