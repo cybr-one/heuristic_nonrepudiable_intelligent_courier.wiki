@@ -12,7 +12,7 @@ Redistributions of source code must retain the above copyright notice, this list
 
 >## In the event of a government shutdown
 
->_**Estonia 2007**_
+>_**Estonia 2007**
 
 >_**Seattle 2020**_
 
@@ -59,9 +59,9 @@ _The search returned 0 results.
 
 >_**Civil unrest in Seattle's Capitol Hill Autonomous Zone (2020)**_
 
->_**January 6th insurrection on the United States Capitol**_
+>_**January 6th insurrection on the United States Capitol (2021)**_
 
-> The effects are cyber-physical in nature as information was weaponized with malicious intent and delivered to humans using electronic methods, and causing physical actions tied to a geodesic point on the earth's surface. 
+> The effects are cyber-physical in nature as information is weaponized with malicious intent and delivered to humans using electronic methods, causing physical actions tied to a geographic point on the earth's surface. 
 
 # ATTACK NARRATIVE
 
@@ -77,9 +77,7 @@ causing
 
 resulting in
 
-Targeted, low density pockets of civil unrest throughout the United States of America
-
-
+Targeted, low density bursts of civil unrest throughout the United States 
 
 **## OSINT confirms the plausibility of the attack narrative as "almost certain" in accordance with NIST Special Publication 800-30.**
 
@@ -90,16 +88,44 @@ Targeted, low density pockets of civil unrest throughout the United States of Am
 
 >The thing that we call the Networked Society today looked differently a hundred years ago. One of the primary ways to communicate was with carrier pigeons. With training, they have been used for communication for a very long time, especially in China. In ancient Egypt, people used pigeons to send messages home from ships at sea. Carrier pigeons are also mentioned several times in ancient Greek and Roman literature.
 
+>In the 2020 Vanderbilt Law Review essay _Social Checks and Balances : A Private Fairness Doctrine_, Michael P. Vandenburgh argues that private governance initiatives such as the new private fairness doctrine can also bolster the social checks and balances that support the processes of
+democratic governance. Any intervention into the flow of information creates risks, but so does inaction, and the private fairness doctrine holds out the possibility of improving the information available for public discourse while limiting the risks of government intervention. In the long term, the concept of private governance can also stimulate creative thinking on interventions to improve other core democratic processes, including campaign finance, voting, ballot security, and
+others. 
+
+>
+
 >##Technical Approach 
 >People
 
-Veterans
+**Veterans**
+New Media Outreach 
+Opportunity
+Public / Private Partnership Training & Apprenticeship 
+Broadening Participation in Computing - Americans with Disabilities 
+Liminal Space for Transition 
 
-Farmers
+**Processes** 
 
-Governments
 
->##Processes - Carrier Pigeons, CI / CD, Machine Learning 
+**Carrier Pigeons**
+Analyze homing capabilities of pigeons. 
+Continuously Integrate and Deploy data to Machine Learning Engine 
+Verify Mean Time to Recovery
+Validate Recovery Time Objectives 
 
->##Technology - Social Media, sUAS
+**Technology**
+Business
+- Social Media DR COOP
+
+Information 
+- Steganography 
+
+Network 
+- 5G RAN, 3GPP / LoRA, 802.11x, 900mhz, LMR
+
+Data 
+- Blockchain
+
+Technology
+- Unmanned Aerial Systems 
 
